@@ -1,0 +1,23 @@
+{
+  "name": "react-toc-builder-examples",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "sync-lib": "node scripts/sync-lib.mjs",
+    "predev": "npm run sync-lib",
+    "dev": "vite",
+    "prebuild": "npm run sync-lib",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dompurify": "^3.4.5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}
