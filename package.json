@@ -13,7 +13,7 @@
     "build": "vite build",
     "preview": "vite preview"
   },
-  "dependencies": {
+   "dependencies": {
     "dompurify": "^3.4.5",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
