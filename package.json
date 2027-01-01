@@ -8,7 +8,8 @@
     "sync-lib": "node scripts/sync-lib.mjs",
     "predev": "npm run sync-lib",
     "dev": "vite",
-    "prebuild": "cd .. && npm run build && cd examples && npm run sync-lib",
+    "prebuild": "npm run build:lib && npm run sync-lib",
+    "build:lib": "npm --prefix ../react-toc-builder run build",
     "build": "vite build",
     "preview": "vite preview"
   },
